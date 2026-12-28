@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.parquet
+data/
+figures/
+
+# Virtual environments
+.venv
+
+# Exploratory outputs
+figures/*
+!figures/.gitkeep
+!figures/final/
+!figures/final/*.png
+
+# OS/editor
+.DS_Store
+.vscode/
+CACHEDIR.TAG
